@@ -9,7 +9,9 @@ NeuroEvolution of Augmenting Topologies (NEAT)
 1. 提出 crossover 的方法
 2. fitness 考慮網路大小
 
-## [Regularized Evolution for Image Classifier Architecture Search](https://arxiv.org/pdf/1802.01548.pdf)
+## Regularized Evolution for Image Classifier Architecture Search
+
+* https://arxiv.org/pdf/1802.01548.pdf
 
 承襲 NEAT，改現代架構 (以層連接)
 
