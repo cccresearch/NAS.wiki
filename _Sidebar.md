@@ -1,4 +1,4 @@
-# 神經架構搜尋
+# 神經架構搜尋 (NAS)
 
 * [NAS 簡介](NAS_Overview)
 * [NAS 與演化計算](NAS_Evolution)
