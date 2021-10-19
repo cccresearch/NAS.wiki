@@ -3,7 +3,6 @@
 * [NAS 簡介](NAS_Overview)
 * [NAS 與演化計算](NAS_Evolution)
 * [NAS 與強化學習](NAS_Reinforce)
-* [NAS 論文筆記](NAS_Paper)
 * [NAS 程式實作](NAS_Code)
 * [NAS 重要論文](NAS_Reference)
 * [補充:深度學習](DeepLearning)
