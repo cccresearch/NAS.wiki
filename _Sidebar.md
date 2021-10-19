@@ -6,3 +6,4 @@
 * [NAS 論文筆記](NAS_Paper)
 * [NAS 程式實作](NAS_Code)
 * [NAS 參考文獻](NAS_Reference)
+* [補充:深度學習基礎文獻](Deep_Reference)
