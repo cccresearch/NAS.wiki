@@ -1,0 +1,1 @@
+[陳鍾誠](https://www.nqu.edu.tw/educsie/index.php?act=blog&code=list&ids=4) 於 [金門大學](https://www.nqu.edu.tw/) [資訊工程系](https://www.nqu.edu.tw/educsie/)
