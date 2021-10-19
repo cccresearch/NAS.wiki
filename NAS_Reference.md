@@ -29,11 +29,3 @@ Psychological review](https://www.semanticscholar.org/paper/The-perceptron%3A-a-
 * [如何看待神經架構搜索（Neural Architecture Search）的發展？](https://www.xuehua.tw/a/5fd490e6b1d271036e0545f9)
 * [神经网络结构搜索, Shusen Wang, YouTube](https://www.youtube.com/watch?v=voWgnMpFaW8)
     * https://github.com/wangshusen/DeepLearning
-
-## 基礎
-
-* [Convolution Neural Network 介紹(CNN 介紹)](https://medium.com/@chenchoulo/convolution-neural-network-cnn-175d924bfcc1)
-* [EfficientNet: Rethinking Model Scaling for Convolutional Neural Networks](https://arxiv.org/pdf/1905.11946.pdf)
-* [NLLLoss 函式介紹與程式實作](https://clay-atlas.com/blog/2019/12/16/machine-learning-notes-nllloss-function/)
-* [卷積神經網絡 CNN 經典模型 — LeNet、AlexNet、VGG、NiN with Pytorch code](https://medium.com/ching-i/%E5%8D%B7%E7%A9%8D%E7%A5%9E%E7%B6%93%E7%B6%B2%E7%B5%A1-cnn-%E7%B6%93%E5%85%B8%E6%A8%A1%E5%9E%8B-lenet-alexnet-vgg-nin-with-pytorch-code-84462d6cf60c)
-* [MNIST Handwritten Digit Recognition in PyTorch](https://nextjournal.com/gkoehler/pytorch-mnist)
