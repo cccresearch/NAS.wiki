@@ -29,16 +29,6 @@ Psychological review](https://www.semanticscholar.org/paper/The-perceptron%3A-a-
 * [如何看待神經架構搜索（Neural Architecture Search）的發展？](https://www.xuehua.tw/a/5fd490e6b1d271036e0545f9)
 * [神经网络结构搜索, Shusen Wang, YouTube](https://www.youtube.com/watch?v=voWgnMpFaW8)
     * https://github.com/wangshusen/DeepLearning
-    
-## 程式
-* https://github.com/xiaoiker/NAS-With-Code (讚)
-    * https://github.com/ajbrock/SMASH
-    * [自动深度学习库 (AutoDL-Projects)](https://github.com/D-X-Y/AutoDL-Projects/blob/main/docs/README_CN.md)
-* Neural Network Intelligence
-    * https://nni.readthedocs.io/en/stable/contents.html
-    * https://github.com/microsoft/nni/
-    * [中文說明](https://github.com/microsoft/nni/blob/9a4d0d67506f5e1197238344fed858305fbb4494/README_zh_CN.md)
-    * [中文手冊](https://nni.readthedocs.io/zh/stable/index.html)
 
 ## 基礎
 
