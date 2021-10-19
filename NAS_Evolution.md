@@ -1,6 +1,8 @@
 # 神經架構搜尋 NAS 與演化計算
 
-## Evolving Neural Networks through Augmenting Topologies
+
+
+## 2002 -- Evolving Neural Networks through Augmenting Topologies
 
 NeuroEvolution of Augmenting Topologies (NEAT)
 
@@ -10,7 +12,7 @@ NeuroEvolution of Augmenting Topologies (NEAT)
 1. 提出 crossover 的方法
 2. fitness 考慮網路大小
 
-## Regularized Evolution for Image Classifier Architecture Search
+## 2018 -- Regularized Evolution for Image Classifier Architecture Search
 
 * https://arxiv.org/pdf/1802.01548.pdf
 
