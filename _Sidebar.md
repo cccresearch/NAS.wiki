@@ -5,4 +5,7 @@
 * [NAS 與強化學習](NAS_Reinforce)
 * [NAS 程式實作](NAS_Code)
 * [NAS 重要論文](NAS_Reference)
-* [補充:深度學習](DeepLearning)
+
+## 補充
+* [深度學習](DeepLearning)
+* [PyTorch](PyTorch)
