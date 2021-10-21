@@ -1,5 +1,24 @@
 # CUDA GPU
 
+## conda
+
+```
+(base) csienqu-teacher:ccc csienqu$ conda activate demo
+Could not find conda environment: demo
+You can list all discoverable environments with `conda info --envs`.
+
+(base) csienqu-teacher:ccc csienqu$ python --version
+Python 3.8.5
+(base) csienqu-teacher:ccc csienqu$ python
+Python 3.8.5 (default, Sep  4 2020, 02:22:02) 
+[Clang 10.0.0 ] :: Anaconda, Inc. on darwin
+Type "help", "copyright", "credits" or "license" for more information.
+>>> import torch
+
+>>> 
+>>> torch.cuda.is_available()
+```
+
 ## MAC 安裝
 
 * https://pytorch.org/
