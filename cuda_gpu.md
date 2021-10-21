@@ -1,5 +1,7 @@
 # CUDA GPU
 
+* https://stackoverflow.com/questions/48152674/how-to-check-if-pytorch-is-using-the-gpu
+
 ## conda
 
 ```
